@@ -5,4 +5,5 @@
 - Cold boot
 - Linux Fuindamentals-1
 - Red Team Fundamentals
+- soc fundamentals
   
